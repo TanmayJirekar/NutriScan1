@@ -1,0 +1,1 @@
+{"features": ["Age", "Gender", "Blood Type", "Billing Amount", "Room Number", "Admission Type", "Medication", "Test Results", "Insurance Provider", "Admission_Duration"], "target_classes": ["Arthritis", "Asthma", "Cancer", "Diabetes", "Hypertension", "Obesity"]}
