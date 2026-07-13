@@ -25,7 +25,6 @@ groq
 
 scikit-learn
 xgboost
-tensorflow-cpu
 
 fpdf
 reportlab
