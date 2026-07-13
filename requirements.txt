@@ -13,6 +13,9 @@ pandas
 requests
 streamlit-option-menu
 
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
 easyocr
 opencv-python-headless
 pyzbar
@@ -22,7 +25,7 @@ groq
 
 scikit-learn
 xgboost
-tensorflow
+tensorflow-cpu
 
 fpdf
 reportlab
